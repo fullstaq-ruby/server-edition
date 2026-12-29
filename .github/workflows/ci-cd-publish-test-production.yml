@@ -68,7 +68,7 @@ jobs:
             common-rpm
             rbenv-deb
             rbenv-rpm
-            ruby-pkg_4.0_centos-8_normal ruby-pkg_4.0_centos-8_jemalloc ruby-pkg_3.4_centos-8_normal ruby-pkg_3.4_centos-8_jemalloc ruby-pkg_3.3_centos-8_normal ruby-pkg_3.3_centos-8_jemalloc ruby-pkg_4.0.10_centos-8_normal ruby-pkg_4.0.10_centos-8_jemalloc ruby-pkg_3.4.13_centos-8_normal ruby-pkg_3.4.13_centos-8_jemalloc ruby-pkg_3.3.14_centos-8_normal ruby-pkg_3.3.14_centos-8_jemalloc ruby-pkg_4.0_debian-12_normal ruby-pkg_4.0_debian-12_jemalloc ruby-pkg_3.4_debian-12_normal ruby-pkg_3.4_debian-12_jemalloc ruby-pkg_3.3_debian-12_normal ruby-pkg_3.3_debian-12_jemalloc ruby-pkg_4.0.10_debian-12_normal ruby-pkg_4.0.10_debian-12_jemalloc ruby-pkg_3.4.13_debian-12_normal ruby-pkg_3.4.13_debian-12_jemalloc ruby-pkg_3.3.14_debian-12_normal ruby-pkg_3.3.14_debian-12_jemalloc ruby-pkg_4.0_debian-13_normal ruby-pkg_4.0_debian-13_jemalloc ruby-pkg_3.4_debian-13_normal ruby-pkg_3.4_debian-13_jemalloc ruby-pkg_3.3_debian-13_normal ruby-pkg_3.3_debian-13_jemalloc ruby-pkg_4.0.10_debian-13_normal ruby-pkg_4.0.10_debian-13_jemalloc ruby-pkg_3.4.13_debian-13_normal ruby-pkg_3.4.13_debian-13_jemalloc ruby-pkg_3.3.14_debian-13_normal ruby-pkg_3.3.14_debian-13_jemalloc ruby-pkg_4.0_el-9_normal ruby-pkg_4.0_el-9_jemalloc ruby-pkg_3.4_el-9_normal ruby-pkg_3.4_el-9_jemalloc ruby-pkg_3.3_el-9_normal ruby-pkg_3.3_el-9_jemalloc ruby-pkg_4.0.10_el-9_normal ruby-pkg_4.0.10_el-9_jemalloc ruby-pkg_3.4.13_el-9_normal ruby-pkg_3.4.13_el-9_jemalloc ruby-pkg_3.3.14_el-9_normal ruby-pkg_3.3.14_el-9_jemalloc ruby-pkg_4.0_ubuntu-22.04_normal ruby-pkg_4.0_ubuntu-22.04_jemalloc ruby-pkg_3.4_ubuntu-22.04_normal ruby-pkg_3.4_ubuntu-22.04_jemalloc ruby-pkg_3.3_ubuntu-22.04_normal ruby-pkg_3.3_ubuntu-22.04_jemalloc ruby-pkg_4.0.10_ubuntu-22.04_normal ruby-pkg_4.0.10_ubuntu-22.04_jemalloc ruby-pkg_3.4.13_ubuntu-22.04_normal ruby-pkg_3.4.13_ubuntu-22.04_jemalloc ruby-pkg_3.3.14_ubuntu-22.04_normal ruby-pkg_3.3.14_ubuntu-22.04_jemalloc ruby-pkg_4.0_ubuntu-24.04_normal ruby-pkg_4.0_ubuntu-24.04_jemalloc ruby-pkg_3.4_ubuntu-24.04_normal ruby-pkg_3.4_ubuntu-24.04_jemalloc ruby-pkg_3.3_ubuntu-24.04_normal ruby-pkg_3.3_ubuntu-24.04_jemalloc ruby-pkg_4.0.10_ubuntu-24.04_normal ruby-pkg_4.0.10_ubuntu-24.04_jemalloc ruby-pkg_3.4.13_ubuntu-24.04_normal ruby-pkg_3.4.13_ubuntu-24.04_jemalloc ruby-pkg_3.3.14_ubuntu-24.04_normal ruby-pkg_3.3.14_ubuntu-24.04_jemalloc
+            ruby-pkg_4.1_centos-8_normal ruby-pkg_4.1_centos-8_jemalloc ruby-pkg_4.0_centos-8_normal ruby-pkg_4.0_centos-8_jemalloc ruby-pkg_3.4_centos-8_normal ruby-pkg_3.4_centos-8_jemalloc ruby-pkg_3.3_centos-8_normal ruby-pkg_3.3_centos-8_jemalloc ruby-pkg_4.1.0_centos-8_normal ruby-pkg_4.1.0_centos-8_jemalloc ruby-pkg_4.0.10_centos-8_normal ruby-pkg_4.0.10_centos-8_jemalloc ruby-pkg_3.4.13_centos-8_normal ruby-pkg_3.4.13_centos-8_jemalloc ruby-pkg_3.3.14_centos-8_normal ruby-pkg_3.3.14_centos-8_jemalloc ruby-pkg_4.1_debian-12_normal ruby-pkg_4.1_debian-12_jemalloc ruby-pkg_4.0_debian-12_normal ruby-pkg_4.0_debian-12_jemalloc ruby-pkg_3.4_debian-12_normal ruby-pkg_3.4_debian-12_jemalloc ruby-pkg_3.3_debian-12_normal ruby-pkg_3.3_debian-12_jemalloc ruby-pkg_4.1.0_debian-12_normal ruby-pkg_4.1.0_debian-12_jemalloc ruby-pkg_4.0.10_debian-12_normal ruby-pkg_4.0.10_debian-12_jemalloc ruby-pkg_3.4.13_debian-12_normal ruby-pkg_3.4.13_debian-12_jemalloc ruby-pkg_3.3.14_debian-12_normal ruby-pkg_3.3.14_debian-12_jemalloc ruby-pkg_4.1_debian-13_normal ruby-pkg_4.1_debian-13_jemalloc ruby-pkg_4.0_debian-13_normal ruby-pkg_4.0_debian-13_jemalloc ruby-pkg_3.4_debian-13_normal ruby-pkg_3.4_debian-13_jemalloc ruby-pkg_3.3_debian-13_normal ruby-pkg_3.3_debian-13_jemalloc ruby-pkg_4.1.0_debian-13_normal ruby-pkg_4.1.0_debian-13_jemalloc ruby-pkg_4.0.10_debian-13_normal ruby-pkg_4.0.10_debian-13_jemalloc ruby-pkg_3.4.13_debian-13_normal ruby-pkg_3.4.13_debian-13_jemalloc ruby-pkg_3.3.14_debian-13_normal ruby-pkg_3.3.14_debian-13_jemalloc ruby-pkg_4.1_el-9_normal ruby-pkg_4.1_el-9_jemalloc ruby-pkg_4.0_el-9_normal ruby-pkg_4.0_el-9_jemalloc ruby-pkg_3.4_el-9_normal ruby-pkg_3.4_el-9_jemalloc ruby-pkg_3.3_el-9_normal ruby-pkg_3.3_el-9_jemalloc ruby-pkg_4.1.0_el-9_normal ruby-pkg_4.1.0_el-9_jemalloc ruby-pkg_4.0.10_el-9_normal ruby-pkg_4.0.10_el-9_jemalloc ruby-pkg_3.4.13_el-9_normal ruby-pkg_3.4.13_el-9_jemalloc ruby-pkg_3.3.14_el-9_normal ruby-pkg_3.3.14_el-9_jemalloc ruby-pkg_4.1_ubuntu-22.04_normal ruby-pkg_4.1_ubuntu-22.04_jemalloc ruby-pkg_4.0_ubuntu-22.04_normal ruby-pkg_4.0_ubuntu-22.04_jemalloc ruby-pkg_3.4_ubuntu-22.04_normal ruby-pkg_3.4_ubuntu-22.04_jemalloc ruby-pkg_3.3_ubuntu-22.04_normal ruby-pkg_3.3_ubuntu-22.04_jemalloc ruby-pkg_4.1.0_ubuntu-22.04_normal ruby-pkg_4.1.0_ubuntu-22.04_jemalloc ruby-pkg_4.0.10_ubuntu-22.04_normal ruby-pkg_4.0.10_ubuntu-22.04_jemalloc ruby-pkg_3.4.13_ubuntu-22.04_normal ruby-pkg_3.4.13_ubuntu-22.04_jemalloc ruby-pkg_3.3.14_ubuntu-22.04_normal ruby-pkg_3.3.14_ubuntu-22.04_jemalloc ruby-pkg_4.1_ubuntu-24.04_normal ruby-pkg_4.1_ubuntu-24.04_jemalloc ruby-pkg_4.0_ubuntu-24.04_normal ruby-pkg_4.0_ubuntu-24.04_jemalloc ruby-pkg_3.4_ubuntu-24.04_normal ruby-pkg_3.4_ubuntu-24.04_jemalloc ruby-pkg_3.3_ubuntu-24.04_normal ruby-pkg_3.3_ubuntu-24.04_jemalloc ruby-pkg_4.1.0_ubuntu-24.04_normal ruby-pkg_4.1.0_ubuntu-24.04_jemalloc ruby-pkg_4.0.10_ubuntu-24.04_normal ruby-pkg_4.0.10_ubuntu-24.04_jemalloc ruby-pkg_3.4.13_ubuntu-24.04_normal ruby-pkg_3.4.13_ubuntu-24.04_jemalloc ruby-pkg_3.3.14_ubuntu-24.04_normal ruby-pkg_3.3.14_ubuntu-24.04_jemalloc
           ARTIFACT_PATH: pkgs
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
 
@@ -134,6 +134,92 @@ jobs:
 
 
 
+  test_centos_8-4_1-normal:
+    name: 'Test [centos-8/4.1/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [centos-8/4.1/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "centos-8"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "RPM"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "rockylinux:8"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-centos-8_4.1_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_centos_8-4_1-jemalloc:
+    name: 'Test [centos-8/4.1/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [centos-8/4.1/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "centos-8"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "RPM"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "rockylinux:8"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-centos-8_4.1_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_centos_8-4_0-normal:
     name: 'Test [centos-8/4.0/normal]'
     needs:
@@ -390,6 +476,92 @@ jobs:
         run: ./internal-scripts/ci-cd/upload-artifact.sh
         env:
           ARTIFACT_NAME: tested-against-production-centos-8_3.3_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_centos_8-4_1_0-normal:
+    name: 'Test [centos-8/4.1.0/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [centos-8/4.1.0/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "centos-8"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "RPM"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "rockylinux:8"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-centos-8_4.1.0_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_centos_8-4_1_0-jemalloc:
+    name: 'Test [centos-8/4.1.0/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [centos-8/4.1.0/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "centos-8"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "RPM"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "rockylinux:8"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-centos-8_4.1.0_jemalloc
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_centos_8-4_0_10-normal:
@@ -651,6 +823,92 @@ jobs:
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
 
+  test_debian_12-4_1-normal:
+    name: 'Test [debian-12/4.1/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [debian-12/4.1/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "debian-12"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "debian:12"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-debian-12_4.1_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_debian_12-4_1-jemalloc:
+    name: 'Test [debian-12/4.1/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [debian-12/4.1/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "debian-12"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "debian:12"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-debian-12_4.1_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_debian_12-4_0-normal:
     name: 'Test [debian-12/4.0/normal]'
     needs:
@@ -907,6 +1165,92 @@ jobs:
         run: ./internal-scripts/ci-cd/upload-artifact.sh
         env:
           ARTIFACT_NAME: tested-against-production-debian-12_3.3_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_debian_12-4_1_0-normal:
+    name: 'Test [debian-12/4.1.0/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [debian-12/4.1.0/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "debian-12"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "debian:12"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-debian-12_4.1.0_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_debian_12-4_1_0-jemalloc:
+    name: 'Test [debian-12/4.1.0/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [debian-12/4.1.0/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "debian-12"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "debian:12"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-debian-12_4.1.0_jemalloc
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_debian_12-4_0_10-normal:
@@ -1168,6 +1512,92 @@ jobs:
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
 
+  test_debian_13-4_1-normal:
+    name: 'Test [debian-13/4.1/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [debian-13/4.1/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "debian-13"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "debian:13"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-debian-13_4.1_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_debian_13-4_1-jemalloc:
+    name: 'Test [debian-13/4.1/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [debian-13/4.1/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "debian-13"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "debian:13"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-debian-13_4.1_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_debian_13-4_0-normal:
     name: 'Test [debian-13/4.0/normal]'
     needs:
@@ -1424,6 +1854,92 @@ jobs:
         run: ./internal-scripts/ci-cd/upload-artifact.sh
         env:
           ARTIFACT_NAME: tested-against-production-debian-13_3.3_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_debian_13-4_1_0-normal:
+    name: 'Test [debian-13/4.1.0/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [debian-13/4.1.0/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "debian-13"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "debian:13"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-debian-13_4.1.0_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_debian_13-4_1_0-jemalloc:
+    name: 'Test [debian-13/4.1.0/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [debian-13/4.1.0/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "debian-13"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "debian:13"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-debian-13_4.1.0_jemalloc
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_debian_13-4_0_10-normal:
@@ -1685,6 +2201,92 @@ jobs:
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
 
+  test_el_9-4_1-normal:
+    name: 'Test [el-9/4.1/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [el-9/4.1/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "el-9"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "RPM"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "rockylinux:9"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-el-9_4.1_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_el_9-4_1-jemalloc:
+    name: 'Test [el-9/4.1/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [el-9/4.1/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "el-9"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "RPM"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "rockylinux:9"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-el-9_4.1_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_el_9-4_0-normal:
     name: 'Test [el-9/4.0/normal]'
     needs:
@@ -1941,6 +2543,92 @@ jobs:
         run: ./internal-scripts/ci-cd/upload-artifact.sh
         env:
           ARTIFACT_NAME: tested-against-production-el-9_3.3_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_el_9-4_1_0-normal:
+    name: 'Test [el-9/4.1.0/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [el-9/4.1.0/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "el-9"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "RPM"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "rockylinux:9"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-el-9_4.1.0_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_el_9-4_1_0-jemalloc:
+    name: 'Test [el-9/4.1.0/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [el-9/4.1.0/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "el-9"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "RPM"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "rockylinux:9"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-el-9_4.1.0_jemalloc
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_el_9-4_0_10-normal:
@@ -2202,6 +2890,92 @@ jobs:
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
 
+  test_ubuntu_22_04-4_1-normal:
+    name: 'Test [ubuntu-22.04/4.1/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-22.04/4.1/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "ubuntu-22.04"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "ubuntu:22.04"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-ubuntu-22.04_4.1_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_ubuntu_22_04-4_1-jemalloc:
+    name: 'Test [ubuntu-22.04/4.1/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-22.04/4.1/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "ubuntu-22.04"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "ubuntu:22.04"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-ubuntu-22.04_4.1_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_ubuntu_22_04-4_0-normal:
     name: 'Test [ubuntu-22.04/4.0/normal]'
     needs:
@@ -2458,6 +3232,92 @@ jobs:
         run: ./internal-scripts/ci-cd/upload-artifact.sh
         env:
           ARTIFACT_NAME: tested-against-production-ubuntu-22.04_3.3_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_ubuntu_22_04-4_1_0-normal:
+    name: 'Test [ubuntu-22.04/4.1.0/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-22.04/4.1.0/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "ubuntu-22.04"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "ubuntu:22.04"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-ubuntu-22.04_4.1.0_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_ubuntu_22_04-4_1_0-jemalloc:
+    name: 'Test [ubuntu-22.04/4.1.0/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-22.04/4.1.0/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "ubuntu-22.04"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "ubuntu:22.04"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-ubuntu-22.04_4.1.0_jemalloc
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_ubuntu_22_04-4_0_10-normal:
@@ -2719,6 +3579,92 @@ jobs:
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
 
+  test_ubuntu_24_04-4_1-normal:
+    name: 'Test [ubuntu-24.04/4.1/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-24.04/4.1/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "ubuntu-24.04"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "ubuntu:24.04"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-ubuntu-24.04_4.1_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_ubuntu_24_04-4_1-jemalloc:
+    name: 'Test [ubuntu-24.04/4.1/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-24.04/4.1/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "ubuntu-24.04"
+          RUBY_PACKAGE_ID: "4.1"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "ubuntu:24.04"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-ubuntu-24.04_4.1_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_ubuntu_24_04-4_0-normal:
     name: 'Test [ubuntu-24.04/4.0/normal]'
     needs:
@@ -2975,6 +3921,92 @@ jobs:
         run: ./internal-scripts/ci-cd/upload-artifact.sh
         env:
           ARTIFACT_NAME: tested-against-production-ubuntu-24.04_3.3_jemalloc
+          ARTIFACT_PATH: mark-jemalloc
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_ubuntu_24_04-4_1_0-normal:
+    name: 'Test [ubuntu-24.04/4.1.0/normal]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-24.04/4.1.0/normal];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "ubuntu-24.04"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "normal"
+          VARIANT_PACKAGE_SUFFIX: ""
+          TEST_IMAGE_NAME: "ubuntu:24.04"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-normal && touch mark-normal/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-ubuntu-24.04_4.1.0_normal
+          ARTIFACT_PATH: mark-normal
+          CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
+  test_ubuntu_24_04-4_1_0-jemalloc:
+    name: 'Test [ubuntu-24.04/4.1.0/jemalloc]'
+    needs:
+      - publish
+    runs-on: ubuntu-22.04
+    environment: test
+    timeout-minutes: 30
+    if: |
+      github.ref == 'refs/heads/main'
+      && contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-24.04/4.1.0/jemalloc];')
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: ${{ vars.GCLOUD_PROJECT_ID }}
+          workload_identity_provider: projects/${{ vars.GCLOUD_PROJECT_NUM }}/locations/global/workloadIdentityPools/github-ci-test/providers/github-ci-test
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+        with:
+          version: '>= 363.0.0'
+
+      - name: Run tests
+        run: ./internal-scripts/ci-cd/test-packages/run-tests.sh
+        env:
+          DISTRIBUTION_NAME: "ubuntu-24.04"
+          RUBY_PACKAGE_ID: "4.1.0"
+          PACKAGE_FORMAT: "DEB"
+          VARIANT_NAME: "jemalloc"
+          VARIANT_PACKAGE_SUFFIX: "-jemalloc"
+          TEST_IMAGE_NAME: "ubuntu:24.04"
+          APT_REPO_URL: https://apt.fullstaqruby.org
+          YUM_REPO_URL: https://yum.fullstaqruby.org
+
+      - name: Create mark file
+        run: mkdir mark-jemalloc && touch mark-jemalloc/done.txt
+      - name: Mark job as done
+        run: ./internal-scripts/ci-cd/upload-artifact.sh
+        env:
+          ARTIFACT_NAME: tested-against-production-ubuntu-24.04_4.1.0_jemalloc
           ARTIFACT_PATH: mark-jemalloc
           CI_ARTIFACTS_BUCKET: ${{ vars.CI_ARTIFACTS_BUCKET }}
   test_ubuntu_24_04-4_0_10-normal:
@@ -3247,72 +4279,96 @@ jobs:
       contents: write
     needs:
       - publish
+      - test_centos_8-4_1-normal
+      - test_centos_8-4_1-jemalloc
       - test_centos_8-4_0-normal
       - test_centos_8-4_0-jemalloc
       - test_centos_8-3_4-normal
       - test_centos_8-3_4-jemalloc
       - test_centos_8-3_3-normal
       - test_centos_8-3_3-jemalloc
+      - test_centos_8-4_1_0-normal
+      - test_centos_8-4_1_0-jemalloc
       - test_centos_8-4_0_10-normal
       - test_centos_8-4_0_10-jemalloc
       - test_centos_8-3_4_13-normal
       - test_centos_8-3_4_13-jemalloc
       - test_centos_8-3_3_14-normal
       - test_centos_8-3_3_14-jemalloc
+      - test_debian_12-4_1-normal
+      - test_debian_12-4_1-jemalloc
       - test_debian_12-4_0-normal
       - test_debian_12-4_0-jemalloc
       - test_debian_12-3_4-normal
       - test_debian_12-3_4-jemalloc
       - test_debian_12-3_3-normal
       - test_debian_12-3_3-jemalloc
+      - test_debian_12-4_1_0-normal
+      - test_debian_12-4_1_0-jemalloc
       - test_debian_12-4_0_10-normal
       - test_debian_12-4_0_10-jemalloc
       - test_debian_12-3_4_13-normal
       - test_debian_12-3_4_13-jemalloc
       - test_debian_12-3_3_14-normal
       - test_debian_12-3_3_14-jemalloc
+      - test_debian_13-4_1-normal
+      - test_debian_13-4_1-jemalloc
       - test_debian_13-4_0-normal
       - test_debian_13-4_0-jemalloc
       - test_debian_13-3_4-normal
       - test_debian_13-3_4-jemalloc
       - test_debian_13-3_3-normal
       - test_debian_13-3_3-jemalloc
+      - test_debian_13-4_1_0-normal
+      - test_debian_13-4_1_0-jemalloc
       - test_debian_13-4_0_10-normal
       - test_debian_13-4_0_10-jemalloc
       - test_debian_13-3_4_13-normal
       - test_debian_13-3_4_13-jemalloc
       - test_debian_13-3_3_14-normal
       - test_debian_13-3_3_14-jemalloc
+      - test_el_9-4_1-normal
+      - test_el_9-4_1-jemalloc
       - test_el_9-4_0-normal
       - test_el_9-4_0-jemalloc
       - test_el_9-3_4-normal
       - test_el_9-3_4-jemalloc
       - test_el_9-3_3-normal
       - test_el_9-3_3-jemalloc
+      - test_el_9-4_1_0-normal
+      - test_el_9-4_1_0-jemalloc
       - test_el_9-4_0_10-normal
       - test_el_9-4_0_10-jemalloc
       - test_el_9-3_4_13-normal
       - test_el_9-3_4_13-jemalloc
       - test_el_9-3_3_14-normal
       - test_el_9-3_3_14-jemalloc
+      - test_ubuntu_22_04-4_1-normal
+      - test_ubuntu_22_04-4_1-jemalloc
       - test_ubuntu_22_04-4_0-normal
       - test_ubuntu_22_04-4_0-jemalloc
       - test_ubuntu_22_04-3_4-normal
       - test_ubuntu_22_04-3_4-jemalloc
       - test_ubuntu_22_04-3_3-normal
       - test_ubuntu_22_04-3_3-jemalloc
+      - test_ubuntu_22_04-4_1_0-normal
+      - test_ubuntu_22_04-4_1_0-jemalloc
       - test_ubuntu_22_04-4_0_10-normal
       - test_ubuntu_22_04-4_0_10-jemalloc
       - test_ubuntu_22_04-3_4_13-normal
       - test_ubuntu_22_04-3_4_13-jemalloc
       - test_ubuntu_22_04-3_3_14-normal
       - test_ubuntu_22_04-3_3_14-jemalloc
+      - test_ubuntu_24_04-4_1-normal
+      - test_ubuntu_24_04-4_1-jemalloc
       - test_ubuntu_24_04-4_0-normal
       - test_ubuntu_24_04-4_0-jemalloc
       - test_ubuntu_24_04-3_4-normal
       - test_ubuntu_24_04-3_4-jemalloc
       - test_ubuntu_24_04-3_3-normal
       - test_ubuntu_24_04-3_3-jemalloc
+      - test_ubuntu_24_04-4_1_0-normal
+      - test_ubuntu_24_04-4_1_0-jemalloc
       - test_ubuntu_24_04-4_0_10-normal
       - test_ubuntu_24_04-4_0_10-jemalloc
       - test_ubuntu_24_04-3_4_13-normal
@@ -3333,6 +4389,20 @@ jobs:
         run: 'false'
         if: needs.publish.result != 'success'
 
+      - name: Check whether 'Test [centos-8/4.1/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_centos_8-4_1-normal.result != 'success'
+          && (needs.test_centos_8-4_1-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [centos-8/4.1/normal];'))
+      - name: Check whether 'Test [centos-8/4.1/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_centos_8-4_1-jemalloc.result != 'success'
+          && (needs.test_centos_8-4_1-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [centos-8/4.1/jemalloc];'))
       - name: Check whether 'Test [centos-8/4.0/normal]' did not fail
         run: 'false'
         if: |
@@ -3375,6 +4445,20 @@ jobs:
           && needs.test_centos_8-3_3-jemalloc.result != 'success'
           && (needs.test_centos_8-3_3-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [centos-8/3.3/jemalloc];'))
+      - name: Check whether 'Test [centos-8/4.1.0/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_centos_8-4_1_0-normal.result != 'success'
+          && (needs.test_centos_8-4_1_0-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [centos-8/4.1.0/normal];'))
+      - name: Check whether 'Test [centos-8/4.1.0/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_centos_8-4_1_0-jemalloc.result != 'success'
+          && (needs.test_centos_8-4_1_0-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [centos-8/4.1.0/jemalloc];'))
       - name: Check whether 'Test [centos-8/4.0.10/normal]' did not fail
         run: 'false'
         if: |
@@ -3417,6 +4501,20 @@ jobs:
           && needs.test_centos_8-3_3_14-jemalloc.result != 'success'
           && (needs.test_centos_8-3_3_14-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [centos-8/3.3.14/jemalloc];'))
+      - name: Check whether 'Test [debian-12/4.1/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_debian_12-4_1-normal.result != 'success'
+          && (needs.test_debian_12-4_1-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [debian-12/4.1/normal];'))
+      - name: Check whether 'Test [debian-12/4.1/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_debian_12-4_1-jemalloc.result != 'success'
+          && (needs.test_debian_12-4_1-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [debian-12/4.1/jemalloc];'))
       - name: Check whether 'Test [debian-12/4.0/normal]' did not fail
         run: 'false'
         if: |
@@ -3459,6 +4557,20 @@ jobs:
           && needs.test_debian_12-3_3-jemalloc.result != 'success'
           && (needs.test_debian_12-3_3-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [debian-12/3.3/jemalloc];'))
+      - name: Check whether 'Test [debian-12/4.1.0/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_debian_12-4_1_0-normal.result != 'success'
+          && (needs.test_debian_12-4_1_0-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [debian-12/4.1.0/normal];'))
+      - name: Check whether 'Test [debian-12/4.1.0/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_debian_12-4_1_0-jemalloc.result != 'success'
+          && (needs.test_debian_12-4_1_0-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [debian-12/4.1.0/jemalloc];'))
       - name: Check whether 'Test [debian-12/4.0.10/normal]' did not fail
         run: 'false'
         if: |
@@ -3501,6 +4613,20 @@ jobs:
           && needs.test_debian_12-3_3_14-jemalloc.result != 'success'
           && (needs.test_debian_12-3_3_14-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [debian-12/3.3.14/jemalloc];'))
+      - name: Check whether 'Test [debian-13/4.1/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_debian_13-4_1-normal.result != 'success'
+          && (needs.test_debian_13-4_1-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [debian-13/4.1/normal];'))
+      - name: Check whether 'Test [debian-13/4.1/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_debian_13-4_1-jemalloc.result != 'success'
+          && (needs.test_debian_13-4_1-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [debian-13/4.1/jemalloc];'))
       - name: Check whether 'Test [debian-13/4.0/normal]' did not fail
         run: 'false'
         if: |
@@ -3543,6 +4669,20 @@ jobs:
           && needs.test_debian_13-3_3-jemalloc.result != 'success'
           && (needs.test_debian_13-3_3-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [debian-13/3.3/jemalloc];'))
+      - name: Check whether 'Test [debian-13/4.1.0/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_debian_13-4_1_0-normal.result != 'success'
+          && (needs.test_debian_13-4_1_0-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [debian-13/4.1.0/normal];'))
+      - name: Check whether 'Test [debian-13/4.1.0/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_debian_13-4_1_0-jemalloc.result != 'success'
+          && (needs.test_debian_13-4_1_0-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [debian-13/4.1.0/jemalloc];'))
       - name: Check whether 'Test [debian-13/4.0.10/normal]' did not fail
         run: 'false'
         if: |
@@ -3585,6 +4725,20 @@ jobs:
           && needs.test_debian_13-3_3_14-jemalloc.result != 'success'
           && (needs.test_debian_13-3_3_14-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [debian-13/3.3.14/jemalloc];'))
+      - name: Check whether 'Test [el-9/4.1/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_el_9-4_1-normal.result != 'success'
+          && (needs.test_el_9-4_1-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [el-9/4.1/normal];'))
+      - name: Check whether 'Test [el-9/4.1/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_el_9-4_1-jemalloc.result != 'success'
+          && (needs.test_el_9-4_1-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [el-9/4.1/jemalloc];'))
       - name: Check whether 'Test [el-9/4.0/normal]' did not fail
         run: 'false'
         if: |
@@ -3627,6 +4781,20 @@ jobs:
           && needs.test_el_9-3_3-jemalloc.result != 'success'
           && (needs.test_el_9-3_3-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [el-9/3.3/jemalloc];'))
+      - name: Check whether 'Test [el-9/4.1.0/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_el_9-4_1_0-normal.result != 'success'
+          && (needs.test_el_9-4_1_0-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [el-9/4.1.0/normal];'))
+      - name: Check whether 'Test [el-9/4.1.0/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_el_9-4_1_0-jemalloc.result != 'success'
+          && (needs.test_el_9-4_1_0-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [el-9/4.1.0/jemalloc];'))
       - name: Check whether 'Test [el-9/4.0.10/normal]' did not fail
         run: 'false'
         if: |
@@ -3669,6 +4837,20 @@ jobs:
           && needs.test_el_9-3_3_14-jemalloc.result != 'success'
           && (needs.test_el_9-3_3_14-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [el-9/3.3.14/jemalloc];'))
+      - name: Check whether 'Test [ubuntu-22.04/4.1/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_ubuntu_22_04-4_1-normal.result != 'success'
+          && (needs.test_ubuntu_22_04-4_1-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-22.04/4.1/normal];'))
+      - name: Check whether 'Test [ubuntu-22.04/4.1/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_ubuntu_22_04-4_1-jemalloc.result != 'success'
+          && (needs.test_ubuntu_22_04-4_1-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-22.04/4.1/jemalloc];'))
       - name: Check whether 'Test [ubuntu-22.04/4.0/normal]' did not fail
         run: 'false'
         if: |
@@ -3711,6 +4893,20 @@ jobs:
           && needs.test_ubuntu_22_04-3_3-jemalloc.result != 'success'
           && (needs.test_ubuntu_22_04-3_3-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-22.04/3.3/jemalloc];'))
+      - name: Check whether 'Test [ubuntu-22.04/4.1.0/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_ubuntu_22_04-4_1_0-normal.result != 'success'
+          && (needs.test_ubuntu_22_04-4_1_0-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-22.04/4.1.0/normal];'))
+      - name: Check whether 'Test [ubuntu-22.04/4.1.0/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_ubuntu_22_04-4_1_0-jemalloc.result != 'success'
+          && (needs.test_ubuntu_22_04-4_1_0-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-22.04/4.1.0/jemalloc];'))
       - name: Check whether 'Test [ubuntu-22.04/4.0.10/normal]' did not fail
         run: 'false'
         if: |
@@ -3753,6 +4949,20 @@ jobs:
           && needs.test_ubuntu_22_04-3_3_14-jemalloc.result != 'success'
           && (needs.test_ubuntu_22_04-3_3_14-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-22.04/3.3.14/jemalloc];'))
+      - name: Check whether 'Test [ubuntu-24.04/4.1/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_ubuntu_24_04-4_1-normal.result != 'success'
+          && (needs.test_ubuntu_24_04-4_1-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-24.04/4.1/normal];'))
+      - name: Check whether 'Test [ubuntu-24.04/4.1/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_ubuntu_24_04-4_1-jemalloc.result != 'success'
+          && (needs.test_ubuntu_24_04-4_1-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-24.04/4.1/jemalloc];'))
       - name: Check whether 'Test [ubuntu-24.04/4.0/normal]' did not fail
         run: 'false'
         if: |
@@ -3795,6 +5005,20 @@ jobs:
           && needs.test_ubuntu_24_04-3_3-jemalloc.result != 'success'
           && (needs.test_ubuntu_24_04-3_3-jemalloc.result != 'skipped'
             || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-24.04/3.3/jemalloc];'))
+      - name: Check whether 'Test [ubuntu-24.04/4.1.0/normal]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_ubuntu_24_04-4_1_0-normal.result != 'success'
+          && (needs.test_ubuntu_24_04-4_1_0-normal.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-24.04/4.1.0/normal];'))
+      - name: Check whether 'Test [ubuntu-24.04/4.1.0/jemalloc]' did not fail
+        run: 'false'
+        if: |
+          github.ref == 'refs/heads/main'
+          && needs.test_ubuntu_24_04-4_1_0-jemalloc.result != 'success'
+          && (needs.test_ubuntu_24_04-4_1_0-jemalloc.result != 'skipped'
+            || contains(inputs.necessary_jobs, ';Test against production repo [ubuntu-24.04/4.1.0/jemalloc];'))
       - name: Check whether 'Test [ubuntu-24.04/4.0.10/normal]' did not fail
         run: 'false'
         if: |
