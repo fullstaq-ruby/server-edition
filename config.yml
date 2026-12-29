@@ -11,6 +11,9 @@ ruby:
   ## NOTE: if you change an existing `full_version` value,
   ## then be sure to bump the corresponding `package_revision`!
   minor_version_packages:
+    - minor_version: '4.1'
+      full_version: '4.1.0'
+      package_revision: '0'
     - minor_version: '4.0'
       full_version: '4.0.10'
       package_revision: '6'
@@ -24,6 +27,8 @@ ruby:
   ## (Optional)
   ## Which tiny Ruby version packages to build.
   tiny_version_packages:
+    - full_version: '4.1.0'
+      package_revision: '0'
     - full_version: '4.0.10'
       package_revision: '0'
     - full_version: '3.4.13'
@@ -92,6 +97,7 @@ variant_exclusions:
       - '3.3'
       - '3.4'
       - '4.0'
+      - '4.1'
 
 ## (Required if variants.jemalloc is true)
 ## Version of Jemalloc to compile against.
